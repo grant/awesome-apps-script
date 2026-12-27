@@ -27,6 +27,7 @@ A collection of awesome [Apps Script](https://developers.google.com/apps-script/
 
 ## Samples
 
+- [Sheets to Notion Starter](https://github.com/kobatolab-lab/sheets-to-notion-starter) – Google Apps Script that syncs a Google Sheet's rows to a Notion page as a bulleted list on a daily time-driven trigger
 - [100-Stop Google Maps Route Links](https://github.com/b4thefomo/google-maps-100-stops) – research + `GMAPS_ROUTE_URL` custom function building one Maps URL for up to 100 stops
 - [Overdue Invoice Email](https://github.com/ir20041011-create/freelancer-spreadsheet-tools/blob/master/apps-script/overdue_summary.gs) – emails you a daily list of overdue invoices from an Invoices sheet using a time-driven trigger
 - [Google Samples](https://github.com/googlesamples/apps-script)
