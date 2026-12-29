@@ -44,6 +44,7 @@ A collection of awesome [Apps Script](https://developers.google.com/apps-script/
 - Other samples
   - [entaq's samples](https://github.com/entaq/GoogleAppsScript)
   - [hijonathan's samples](https://github.com/hijonathan/google-scripts)
+- [Ozon and Wildberries in Google Sheets](https://github.com/mpdata-dev/ozon-wildberries-google-sheets) – `=OZON()` and `=WB()` custom functions that fill product prices and stock through the MPData API
 
 ## Online IDE
 
